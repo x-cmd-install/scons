@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 2,444 · **Forks**: 366 · **Open issues**: 3,455 · **Contributors**: 127
+- **Stars**: 2,445 · **Forks**: 366 · **Open issues**: 3,455 · **Contributors**: 127
 
 ## Totals (cumulative)
 
@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 0 | 11 | 11 | 0 | 0 | 35 |
-| last60d | 2026-09-30 | 0 | 37 | 11 | 0 | 1 | 137 |
-| 90d | 2026-08-31 | 0 | 47 | 12 | 1 | 2 | 162 |
-| last180d | 2026-06-02 | 2 | 74 | 14 | 6 | 3 | 285 |
-| 360d | 2025-12-04 | 2 | 125 | 18 | 8 | 5 | 492 |
-| last720d | 2024-12-09 | 6 | 218 | 21 | 23 | 10 | 831 |
+| 30d | 2026-10-31 | 0 | 11 | 11 | 0 | 0 | 35 |
+| last60d | 2026-10-01 | 0 | 37 | 11 | 0 | 1 | 137 |
+| 90d | 2026-09-01 | 0 | 47 | 12 | 1 | 2 | 162 |
+| last180d | 2026-06-03 | 2 | 73 | 14 | 5 | 3 | 285 |
+| 360d | 2025-12-05 | 2 | 125 | 18 | 8 | 5 | 492 |
+| last720d | 2024-12-10 | 6 | 218 | 21 | 23 | 10 | 831 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for scons lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T08:55:02Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T10:40:52Z._
