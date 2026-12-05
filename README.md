@@ -51,18 +51,37 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 18 · **Merged PRs**: 1254 · **Open PRs**: 38 · **Closed issues**: 2866 · **Open issues**: 589 · **Commits**: 10254
+- **Releases**: 18 · **Merged PRs**: 1254 · **Open PRs**: 38 · **Closed issues**: 2867 · **Open issues**: 588 · **Commits**: 10254
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 0 | 11 | 15 | 0 | 0 | 35 |
-| last60d | 2026-10-05 | 0 | 36 | 15 | 0 | 1 | 137 |
-| 90d | 2026-09-05 | 0 | 47 | 16 | 1 | 2 | 162 |
-| last180d | 2026-06-07 | 2 | 72 | 18 | 5 | 3 | 285 |
-| 360d | 2025-12-09 | 2 | 123 | 22 | 8 | 5 | 492 |
-| last720d | 2024-12-14 | 6 | 218 | 25 | 22 | 10 | 828 |
+| 30d | 2026-11-05 | 0 | 11 | 15 | 0 | 0 | 35 |
+| last60d | 2026-10-06 | 0 | 35 | 15 | 0 | 1 | 137 |
+| 90d | 2026-09-06 | 0 | 47 | 16 | 1 | 2 | 162 |
+| last180d | 2026-06-08 | 2 | 72 | 18 | 4 | 3 | 285 |
+| 360d | 2025-12-10 | 2 | 123 | 22 | 8 | 5 | 492 |
+| last720d | 2024-12-15 | 6 | 216 | 25 | 22 | 10 | 827 |
+
+## Distribution status
+
+Reported by **234** distros on [repology.org](https://repology.org/project/scons). **44** are ✅ on the latest upstream release, **129** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `4.10.1` | ⚠️ outdated |
+| Debian 14 | `4.10.1` | ⚠️ outdated |
+| Debian 13 | `4.8.1` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `4.8.1` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `4.5.2` | ⚠️ outdated |
+| Arch | `4.11.1` | ✅ latest |
+| Homebrew | `4.11.1` | ✅ latest |
+| Fedora rawhide | `4.11.1` | ✅ latest |
+| Nix unstable | `4.10.1` | ⚠️ outdated |
+| Void | `4.11.1` | ✅ latest |
+| Alpine edge | `4.10.1` | ⚠️ outdated |
+| openSUSE Tumbleweed | `4.11.1` | ✅ latest |
 
 ## Improve this data
 
@@ -73,4 +92,4 @@ Install metadata for scons lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261204.yml` · 2026-12-04T03:25:44Z._
+_Snapshot: `data/card/261205.yml` · 2026-12-05T08:58:40Z._
