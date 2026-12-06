@@ -1,31 +1,3 @@
-- repo: devuan_4_0
-  subrepo: chimaera/main
-  srcname: scons
-  binnames:
-    - scons
-    - scons-doc
-  visiblename: scons
-  version: 4.0.1
-  origversion: 4.0.1+dfsg-2
-  status: outdated
-  maintainers:
-    - gcs@debian.org
-  categories:
-    - devel
-- repo: devuan_unstable
-  subrepo: unstable/main
-  srcname: scons
-  binnames:
-    - scons
-    - scons-doc
-  visiblename: scons
-  version: 4.10.1
-  origversion: 4.10.1+dfsg-2
-  status: outdated
-  maintainers:
-    - gcs@debian.org
-  categories:
-    - devel
 - repo: aix_osp
   srcname: scons
   visiblename: scons
@@ -47,14 +19,14 @@
 - repo: aix_osp
   srcname: scons
   visiblename: scons
-  version: 3.0.0
-  origversion: 3.0.0-1
+  version: 2.5.1
+  origversion: 2.5.1-1
   status: legacy
 - repo: aix_osp
   srcname: scons
   visiblename: scons
-  version: 2.5.1
-  origversion: 2.5.1-1
+  version: 3.0.0
+  origversion: 3.0.0-1
   status: legacy
 - repo: aix_osp
   srcname: scons
@@ -62,6 +34,43 @@
   version: 3.0.1
   origversion: 3.0.1-1
   status: outdated
+- repo: parrot
+  subrepo: parrot/main
+  srcname: scons
+  binnames:
+    - scons
+    - scons-doc
+  visiblename: scons
+  version: 4.8.1
+  origversion: 4.8.1+dfsg-1
+  status: outdated
+  maintainers:
+    - gcs@debian.org
+  categories:
+    - devel
+- repo: parrot
+  subrepo: parrot-updates/main
+  srcname: scons
+  binnames:
+    - scons
+    - scons-doc
+  visiblename: scons
+  version: 4.8.1
+  origversion: 4.8.1+dfsg-1
+  status: outdated
+  maintainers:
+    - gcs@debian.org
+  categories:
+    - devel
+- repo: pclinuxos
+  srcname: scons
+  visiblename: scons
+  version: 4.10.0
+  origversion: 4.10.0-1pclos2025
+  status: outdated
+  summary: Open Source software construction tool
+  categories:
+    - Development/Other
 - repo: aixtoolbox
   srcname: python3.12-scons
   visiblename: python3.12-scons
@@ -73,20 +82,200 @@
     - MIT
   categories:
     - Unspecified
-- repo: deepin_23
-  subrepo: main
-  srcname: scons
-  binnames:
-    - scons
-    - scons-doc
-  visiblename: scons
-  version: 4.5.2
-  origversion: 4.5.2+dfsg-1
+- repo: aixtoolbox
+  srcname: python3.9-scons
+  visiblename: python3.9-scons
+  version: 4.4.0
+  origversion: 4.4.0-1
   status: outdated
-  maintainers:
-    - gcs@debian.org
+  summary: An Open Source software construction tool
+  licenses:
+    - MIT
   categories:
-    - misc
+    - Unspecified
+- repo: aixtoolbox
+  srcname: scons
+  visiblename: scons
+  version: 3.1.1
+  origversion: 3.1.1-3
+  status: outdated
+  summary: An Open Source software construction tool
+  licenses:
+    - MIT
+  categories:
+    - Development/Tools
+- repo: almalinux_8
+  subrepo: PowerTools
+  srcname: scons
+  visiblename: scons
+  version: 3.1.2
+  origversion: 3.1.2-1.el8
+  status: outdated
+  summary: An Open Source software construction tool
+  maintainers:
+    - packager@almalinux.org
+  licenses:
+    - MIT
+  categories:
+    - Unspecified
+- repo: nix_stable_24_05
+  srcname: scons_3_1_2
+  visiblename: scons
+  version: 3.1.2
+  origversion: null
+  status: legacy
+  summary: An improved, cross-platform substitute for Make
+  maintainers:
+    - torres.anderson.85@protonmail.com
+  licenses:
+    - MIT
+- repo: npackd_stable
+  srcname: scons
+  binname: scons
+  visiblename: Scons
+  version: "4.3"
+  origversion: null
+  status: legacy
+  licenses:
+    - MIT
+  categories:
+    - Development
+- repo: npackd_stable
+  srcname: scons
+  binname: scons
+  visiblename: Scons
+  version: "4.4"
+  origversion: null
+  status: legacy
+  licenses:
+    - MIT
+  categories:
+    - Development
+- repo: npackd_stable
+  srcname: scons
+  binname: scons
+  visiblename: Scons
+  version: "4.5"
+  origversion: null
+  status: legacy
+  licenses:
+    - MIT
+  categories:
+    - Development
+- repo: npackd_stable
+  srcname: scons
+  binname: scons
+  visiblename: Scons
+  version: 4.5.1
+  origversion: null
+  status: legacy
+  licenses:
+    - MIT
+  categories:
+    - Development
+- repo: npackd_stable
+  srcname: scons
+  binname: scons
+  visiblename: Scons
+  version: 4.5.2
+  origversion: null
+  status: legacy
+  licenses:
+    - MIT
+  categories:
+    - Development
+- repo: nix_stable_24_05
+  srcname: scons_4_1_0
+  visiblename: scons
+  version: 4.1.0
+  origversion: null
+  status: legacy
+  summary: An improved, cross-platform substitute for Make
+  maintainers:
+    - torres.anderson.85@protonmail.com
+  licenses:
+    - MIT
+- repo: npackd_stable
+  srcname: scons
+  binname: scons
+  visiblename: Scons
+  version: "4.7"
+  origversion: null
+  status: outdated
+  licenses:
+    - MIT
+  categories:
+    - Development
+- repo: nix_stable_24_11
+  srcname: scons
+  visiblename: scons
+  version: 4.7.0
+  origversion: null
+  status: outdated
+  summary: Improved, cross-platform substitute for Make
+  maintainers:
+    - torres.anderson.85@protonmail.com
+  licenses:
+    - MIT
+- repo: nix_stable_25_05
+  srcname: scons
+  visiblename: scons
+  version: 4.7.0
+  origversion: null
+  status: outdated
+  summary: Improved, cross-platform substitute for Make
+  maintainers:
+    - fallback-mnt-nix@repology
+  licenses:
+    - MIT
+- repo: aix_osp
+  srcname: scons
+  visiblename: scons
+  version: 2.3.1
+  origversion: 2.3.1-1
+  status: legacy
+- repo: aix_osp
+  srcname: scons
+  visiblename: scons
+  version: 2.3.2
+  origversion: 2.3.2-1
+  status: legacy
+- repo: aix_osp
+  srcname: scons
+  visiblename: scons
+  version: 2.3.3
+  origversion: 2.3.3-1
+  status: legacy
+- repo: aix_osp
+  srcname: scons
+  visiblename: scons
+  version: 2.3.4
+  origversion: 2.3.4-1
+  status: legacy
+- repo: openbsd
+  srcname: devel/scons
+  binname: scons
+  visiblename: devel/scons
+  version: 4.9.1
+  origversion: null
+  status: outdated
+  summary: Python-based build system
+  maintainers:
+    - ports@openbsd.org
+  categories:
+    - devel
+- repo: aix_osp
+  srcname: scons
+  visiblename: scons
+  version: 2.3.5
+  origversion: 2.3.5-1
+  status: legacy
+- repo: aix_osp
+  srcname: scons
+  visiblename: scons
+  version: 2.3.6
+  origversion: 2.3.6-1
+  status: legacy
 - repo: adelie_current
   subrepo: user
   srcname: scons
@@ -145,78 +334,6 @@
   version: 2.3.0
   origversion: 2.3.0-1
   status: legacy
-- repo: aix_osp
-  srcname: scons
-  visiblename: scons
-  version: 2.3.1
-  origversion: 2.3.1-1
-  status: legacy
-- repo: aix_osp
-  srcname: scons
-  visiblename: scons
-  version: 2.3.2
-  origversion: 2.3.2-1
-  status: legacy
-- repo: aix_osp
-  srcname: scons
-  visiblename: scons
-  version: 2.3.3
-  origversion: 2.3.3-1
-  status: legacy
-- repo: aix_osp
-  srcname: scons
-  visiblename: scons
-  version: 2.3.4
-  origversion: 2.3.4-1
-  status: legacy
-- repo: aix_osp
-  srcname: scons
-  visiblename: scons
-  version: 2.3.5
-  origversion: 2.3.5-1
-  status: legacy
-- repo: aix_osp
-  srcname: scons
-  visiblename: scons
-  version: 2.3.6
-  origversion: 2.3.6-1
-  status: legacy
-- repo: aixtoolbox
-  srcname: python3.9-scons
-  visiblename: python3.9-scons
-  version: 4.4.0
-  origversion: 4.4.0-1
-  status: outdated
-  summary: An Open Source software construction tool
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
-- repo: aixtoolbox
-  srcname: scons
-  visiblename: scons
-  version: 3.1.1
-  origversion: 3.1.1-3
-  status: outdated
-  summary: An Open Source software construction tool
-  licenses:
-    - MIT
-  categories:
-    - Development/Tools
-- repo: almalinux_8
-  subrepo: PowerTools
-  srcname: scons
-  visiblename: scons
-  version: 3.1.2
-  origversion: 3.1.2-1.el8
-  status: outdated
-  summary: An Open Source software construction tool
-  maintainers:
-    - packager@almalinux.org
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
 - repo: alpine_3_18
   subrepo: main
   srcname: scons
@@ -490,20 +607,56 @@
     - ncopa@alpinelinux.org
   licenses:
     - MIT
-- repo: deepin_25
+- repo: alpine_3_25
   subrepo: main
   srcname: scons
-  binnames:
-    - scons
-    - scons-doc
+  binname: scons
   visiblename: scons
-  version: 4.5.2
-  origversion: 4.5.2+dfsg-1
+  version: 4.10.1
+  origversion: 4.10.1-r1
   status: outdated
+  summary: Software construction system
   maintainers:
-    - gcs@debian.org
-  categories:
-    - devel
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT
+- repo: alpine_3_25
+  subrepo: main
+  srcname: scons
+  binname: scons-doc
+  visiblename: scons-doc
+  version: 4.10.1
+  origversion: 4.10.1-r1
+  status: outdated
+  summary: Software construction system (documentation)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT
+- repo: nix_stable_25_11
+  srcname: scons
+  visiblename: scons
+  version: 4.10.0
+  origversion: null
+  status: outdated
+  summary: Improved, cross-platform substitute for Make
+  maintainers:
+    - fallback-mnt-nix@repology
+  licenses:
+    - MIT
+- repo: alpine_3_25
+  subrepo: main
+  srcname: scons
+  binname: scons-pyc
+  visiblename: scons-pyc
+  version: 4.10.1
+  origversion: 4.10.1-r1
+  status: outdated
+  summary: Precompiled Python bytecode for scons
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT
 - repo: alpine_edge
   subrepo: main
   srcname: scons
@@ -893,6 +1046,62 @@
     - gcs@debian.org
   categories:
     - devel
+- repo: deepin_23
+  subrepo: main
+  srcname: scons
+  binnames:
+    - scons
+    - scons-doc
+  visiblename: scons
+  version: 4.5.2
+  origversion: 4.5.2+dfsg-1
+  status: outdated
+  maintainers:
+    - gcs@debian.org
+  categories:
+    - misc
+- repo: deepin_25
+  subrepo: main
+  srcname: scons
+  binnames:
+    - scons
+    - scons-doc
+  visiblename: scons
+  version: 4.5.2
+  origversion: 4.5.2+dfsg-1
+  status: outdated
+  maintainers:
+    - gcs@debian.org
+  categories:
+    - devel
+- repo: devuan_4_0
+  subrepo: chimaera/main
+  srcname: scons
+  binnames:
+    - scons
+    - scons-doc
+  visiblename: scons
+  version: 4.0.1
+  origversion: 4.0.1+dfsg-2
+  status: outdated
+  maintainers:
+    - gcs@debian.org
+  categories:
+    - devel
+- repo: devuan_unstable
+  subrepo: unstable/main
+  srcname: scons
+  binnames:
+    - scons
+    - scons-doc
+  visiblename: scons
+  version: 4.10.1
+  origversion: 4.10.1+dfsg-2
+  status: outdated
+  maintainers:
+    - gcs@debian.org
+  categories:
+    - devel
 - repo: epel_7
   srcname: scons
   visiblename: scons
@@ -1184,6 +1393,20 @@
     - MIT
   categories:
     - dev-build
+- repo: openeuler_22_03_lts_sp3
+  srcname: scons
+  binnames:
+    - scons-doc
+    - python3-scons
+  visiblename: scons
+  version: 3.1.1
+  origversion: 3.1.1-5.oe2203sp3
+  status: outdated
+  summary: An Open Source software construction tool
+  licenses:
+    - MIT
+  categories:
+    - Unspecified
 - repo: gentoo
   srcname: dev-build/scons
   visiblename: dev-build/scons
@@ -1286,6 +1509,17 @@
     - MIT
   categories:
     - dev-build
+- repo: openeuler_20_03_lts_sp3
+  srcname: scons
+  visiblename: scons
+  version: 3.1.1
+  origversion: 3.1.1-5.oe1
+  status: outdated
+  summary: An Open Source software construction tool
+  licenses:
+    - MIT
+  categories:
+    - Unspecified
 - repo: liguros_stable
   srcname: dev-build/scons
   visiblename: dev-build/scons
@@ -1353,20 +1587,6 @@
     - MIT
   categories:
     - devel
-- repo: openeuler_22_03_lts_sp3
-  srcname: scons
-  binnames:
-    - scons-doc
-    - python3-scons
-  visiblename: scons
-  version: 3.1.1
-  origversion: 3.1.1-5.oe2203sp3
-  status: outdated
-  summary: An Open Source software construction tool
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
 - repo: mageia_10
   subrepo: core/release
   srcname: scons
@@ -1491,75 +1711,6 @@
     - torres.anderson.85@protonmail.com
   licenses:
     - MIT
-- repo: nix_stable_24_05
-  srcname: scons_3_1_2
-  visiblename: scons
-  version: 3.1.2
-  origversion: null
-  status: legacy
-  summary: An improved, cross-platform substitute for Make
-  maintainers:
-    - torres.anderson.85@protonmail.com
-  licenses:
-    - MIT
-- repo: nix_stable_24_05
-  srcname: scons_4_1_0
-  visiblename: scons
-  version: 4.1.0
-  origversion: null
-  status: legacy
-  summary: An improved, cross-platform substitute for Make
-  maintainers:
-    - torres.anderson.85@protonmail.com
-  licenses:
-    - MIT
-- repo: nix_stable_24_11
-  srcname: scons
-  visiblename: scons
-  version: 4.7.0
-  origversion: null
-  status: outdated
-  summary: Improved, cross-platform substitute for Make
-  maintainers:
-    - torres.anderson.85@protonmail.com
-  licenses:
-    - MIT
-- repo: nix_stable_25_05
-  srcname: scons
-  visiblename: scons
-  version: 4.7.0
-  origversion: null
-  status: outdated
-  summary: Improved, cross-platform substitute for Make
-  maintainers:
-    - fallback-mnt-nix@repology
-  licenses:
-    - MIT
-- repo: nix_stable_25_11
-  srcname: scons
-  visiblename: scons
-  version: 4.10.0
-  origversion: null
-  status: outdated
-  summary: Improved, cross-platform substitute for Make
-  maintainers:
-    - fallback-mnt-nix@repology
-  licenses:
-    - MIT
-- repo: openeuler_22_03_lts_sp4
-  srcname: scons
-  binnames:
-    - scons-doc
-    - python3-scons
-  visiblename: scons
-  version: 3.1.1
-  origversion: 3.1.1-5.oe2203sp4
-  status: outdated
-  summary: An Open Source software construction tool
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
 - repo: nix_stable_26_05
   srcname: scons
   visiblename: scons
@@ -1571,20 +1722,6 @@
     - fallback-mnt-nix@repology
   licenses:
     - MIT
-- repo: ubuntu_25_10
-  subrepo: questing/universe
-  srcname: scons
-  binnames:
-    - scons
-    - scons-doc
-  visiblename: scons
-  version: 4.8.1
-  origversion: 4.8.1+dfsg-1
-  status: outdated
-  maintainers:
-    - gcs@debian.org
-  categories:
-    - universe/devel
 - repo: nix_stable_26_11
   srcname: scons
   visiblename: scons
@@ -1695,95 +1832,6 @@
     - MIT
   categories:
     - Development
-- repo: npackd_stable
-  srcname: scons
-  binname: scons
-  visiblename: Scons
-  version: "4.3"
-  origversion: null
-  status: legacy
-  licenses:
-    - MIT
-  categories:
-    - Development
-- repo: npackd_stable
-  srcname: scons
-  binname: scons
-  visiblename: Scons
-  version: "4.4"
-  origversion: null
-  status: legacy
-  licenses:
-    - MIT
-  categories:
-    - Development
-- repo: npackd_stable
-  srcname: scons
-  binname: scons
-  visiblename: Scons
-  version: "4.5"
-  origversion: null
-  status: legacy
-  licenses:
-    - MIT
-  categories:
-    - Development
-- repo: npackd_stable
-  srcname: scons
-  binname: scons
-  visiblename: Scons
-  version: 4.5.1
-  origversion: null
-  status: legacy
-  licenses:
-    - MIT
-  categories:
-    - Development
-- repo: npackd_stable
-  srcname: scons
-  binname: scons
-  visiblename: Scons
-  version: 4.5.2
-  origversion: null
-  status: legacy
-  licenses:
-    - MIT
-  categories:
-    - Development
-- repo: npackd_stable
-  srcname: scons
-  binname: scons
-  visiblename: Scons
-  version: "4.7"
-  origversion: null
-  status: outdated
-  licenses:
-    - MIT
-  categories:
-    - Development
-- repo: openbsd
-  srcname: devel/scons
-  binname: scons
-  visiblename: devel/scons
-  version: 4.9.1
-  origversion: null
-  status: outdated
-  summary: Python-based build system
-  maintainers:
-    - ports@openbsd.org
-  categories:
-    - devel
-- repo: openeuler_20_03_lts_sp3
-  srcname: scons
-  visiblename: scons
-  version: 3.1.1
-  origversion: 3.1.1-5.oe1
-  status: outdated
-  summary: An Open Source software construction tool
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
 - repo: openeuler_20_03_lts_sp4
   srcname: scons
   visiblename: scons
@@ -1795,20 +1843,34 @@
     - MIT
   categories:
     - Unspecified
-- repo: parrot
-  subrepo: parrot-updates/main
+- repo: pardus_21
+  subrepo: main
   srcname: scons
   binnames:
     - scons
     - scons-doc
   visiblename: scons
-  version: 4.8.1
-  origversion: 4.8.1+dfsg-1
+  version: 4.0.1
+  origversion: 4.0.1+dfsg-2
   status: outdated
   maintainers:
     - gcs@debian.org
   categories:
     - devel
+- repo: openeuler_22_03_lts_sp4
+  srcname: scons
+  binnames:
+    - scons-doc
+    - python3-scons
+  visiblename: scons
+  version: 3.1.1
+  origversion: 3.1.1-5.oe2203sp4
+  status: outdated
+  summary: An Open Source software construction tool
+  licenses:
+    - MIT
+  categories:
+    - Unspecified
 - repo: openeuler_24_03_lts
   srcname: scons
   binnames:
@@ -2003,43 +2065,6 @@
     - MIT
   categories:
     - Unspecified
-- repo: pardus_21
-  subrepo: main
-  srcname: scons
-  binnames:
-    - scons
-    - scons-doc
-  visiblename: scons
-  version: 4.0.1
-  origversion: 4.0.1+dfsg-2
-  status: outdated
-  maintainers:
-    - gcs@debian.org
-  categories:
-    - devel
-- repo: parrot
-  subrepo: parrot/main
-  srcname: scons
-  binnames:
-    - scons
-    - scons-doc
-  visiblename: scons
-  version: 4.8.1
-  origversion: 4.8.1+dfsg-1
-  status: outdated
-  maintainers:
-    - gcs@debian.org
-  categories:
-    - devel
-- repo: pclinuxos
-  srcname: scons
-  visiblename: scons
-  version: 4.10.0
-  origversion: 4.10.0-1pclos2025
-  status: outdated
-  summary: Open Source software construction tool
-  categories:
-    - Development/Other
 - repo: pisi_main
   subrepo: core
   srcname: system/devel/scons
@@ -2636,6 +2661,20 @@
     - universe/devel
 - repo: ubuntu_25_04
   subrepo: plucky/universe
+  srcname: scons
+  binnames:
+    - scons
+    - scons-doc
+  visiblename: scons
+  version: 4.8.1
+  origversion: 4.8.1+dfsg-1
+  status: outdated
+  maintainers:
+    - gcs@debian.org
+  categories:
+    - universe/devel
+- repo: ubuntu_25_10
+  subrepo: questing/universe
   srcname: scons
   binnames:
     - scons
