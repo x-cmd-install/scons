@@ -14,12 +14,12 @@ x install scons
 
 ## Code insight
 
-Total: **320,251** lines of code across **2422** files in the top 5 languages.
+Total: **320,280** lines of code across **2426** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 164,936 | 51,089 | 38,196 | 1778 |
-| Xml | 78,883 | 5,031 | 8,020 | 544 |
+| Python | 164,930 | 51,120 | 38,220 | 1782 |
+| Xml | 78,918 | 5,031 | 8,021 | 544 |
 | XSL | 37,221 | 2,050 | 4,906 | 58 |
 | Svg | 29,535 | 19 | 15 | 19 |
 | ReStructuredText | 3,534 | 0 | 1,186 | 23 |
@@ -43,30 +43,30 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `4.11.1` (2026-08-27)
-- **Last commit**: 2026-11-27
+- **Last commit**: 2026-12-06
 
 ## Popularity
 
-- **Stars**: 2,447 · **Forks**: 367 · **Open issues**: 3,455 · **Contributors**: 127
+- **Stars**: 2,447 · **Forks**: 366 · **Open issues**: 3,455 · **Contributors**: 128
 
 ## Totals (cumulative)
 
-- **Releases**: 18 · **Merged PRs**: 1254 · **Open PRs**: 38 · **Closed issues**: 2867 · **Open issues**: 588 · **Commits**: 10254
+- **Releases**: 18 · **Merged PRs**: 1259 · **Open PRs**: 36 · **Closed issues**: 2873 · **Open issues**: 582 · **Commits**: 10269
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 0 | 11 | 15 | 0 | 0 | 35 |
-| last60d | 2026-10-06 | 0 | 35 | 15 | 0 | 1 | 137 |
-| 90d | 2026-09-06 | 0 | 47 | 16 | 1 | 2 | 162 |
-| last180d | 2026-06-08 | 2 | 72 | 18 | 4 | 3 | 285 |
-| 360d | 2025-12-10 | 2 | 123 | 22 | 8 | 5 | 492 |
-| last720d | 2024-12-15 | 6 | 216 | 25 | 22 | 10 | 827 |
+| 30d | 2026-11-06 | 0 | 16 | 13 | 0 | 0 | 43 |
+| last60d | 2026-10-07 | 0 | 40 | 13 | 0 | 1 | 122 |
+| 90d | 2026-09-07 | 0 | 50 | 14 | 1 | 2 | 172 |
+| last180d | 2026-06-09 | 2 | 77 | 16 | 4 | 3 | 287 |
+| 360d | 2025-12-11 | 2 | 128 | 20 | 8 | 5 | 505 |
+| last720d | 2024-12-16 | 6 | 219 | 23 | 22 | 10 | 831 |
 
 ## Distribution status
 
-Reported by **234** distros on [repology.org](https://repology.org/project/scons). **44** are ✅ on the latest upstream release, **129** are ⚠️ on an older version.
+Reported by **237** distros on [repology.org](https://repology.org/project/scons). **44** are ✅ on the latest upstream release, **132** are ⚠️ on an older version.
 
 | Distro | Version | Status |
 |--------|---------|--------|
@@ -92,4 +92,4 @@ Install metadata for scons lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T08:58:40Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T08:38:53Z._
