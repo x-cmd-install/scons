@@ -47,41 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 2,447 · **Forks**: 366 · **Open issues**: 3,455 · **Contributors**: 128
+- **Stars**: 2,449 · **Forks**: 366 · **Open issues**: 3,455 · **Contributors**: 128
 
 ## Totals (cumulative)
 
-- **Releases**: 18 · **Merged PRs**: 1259 · **Open PRs**: 36 · **Closed issues**: 2873 · **Open issues**: 582 · **Commits**: 10269
+- **Releases**: 18 · **Merged PRs**: 1259 · **Open PRs**: 37 · **Closed issues**: 2876 · **Open issues**: 579 · **Commits**: 10269
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 0 | 16 | 13 | 0 | 0 | 43 |
-| last60d | 2026-10-07 | 0 | 40 | 13 | 0 | 1 | 122 |
-| 90d | 2026-09-07 | 0 | 50 | 14 | 1 | 2 | 172 |
-| last180d | 2026-06-09 | 2 | 77 | 16 | 4 | 3 | 287 |
-| 360d | 2025-12-11 | 2 | 128 | 20 | 8 | 5 | 505 |
-| last720d | 2024-12-16 | 6 | 219 | 23 | 22 | 10 | 831 |
-
-## Distribution status
-
-Reported by **237** distros on [repology.org](https://repology.org/project/scons). **44** are ✅ on the latest upstream release, **132** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `4.10.1` | ⚠️ outdated |
-| Debian 14 | `4.10.1` | ⚠️ outdated |
-| Debian 13 | `4.8.1` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `4.8.1` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `4.5.2` | ⚠️ outdated |
-| Arch | `4.11.1` | ✅ latest |
-| Homebrew | `4.11.1` | ✅ latest |
-| Fedora rawhide | `4.11.1` | ✅ latest |
-| Nix unstable | `4.10.1` | ⚠️ outdated |
-| Void | `4.11.1` | ✅ latest |
-| Alpine edge | `4.10.1` | ⚠️ outdated |
-| openSUSE Tumbleweed | `4.11.1` | ✅ latest |
+| 30d | 2026-11-08 | 0 | 15 | 13 | 0 | 0 | 43 |
+| last60d | 2026-10-09 | 0 | 39 | 14 | 0 | 1 | 122 |
+| 90d | 2026-09-09 | 0 | 50 | 15 | 1 | 2 | 172 |
+| last180d | 2026-06-11 | 2 | 76 | 17 | 4 | 3 | 287 |
+| 360d | 2025-12-13 | 2 | 128 | 21 | 8 | 5 | 505 |
+| last720d | 2024-12-18 | 6 | 217 | 24 | 21 | 10 | 822 |
 
 ## Improve this data
 
@@ -92,4 +73,4 @@ Install metadata for scons lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T08:38:53Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T12:50:42Z._
