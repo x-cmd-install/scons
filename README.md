@@ -14,11 +14,11 @@ x install scons
 
 ## Code insight
 
-Total: **320,280** lines of code across **2426** files in the top 5 languages.
+Total: **320,361** lines of code across **2428** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 164,930 | 51,120 | 38,220 | 1782 |
+| Python | 165,006 | 51,138 | 38,243 | 1784 |
 | Xml | 78,918 | 5,031 | 8,021 | 544 |
 | XSL | 37,221 | 2,050 | 4,906 | 58 |
 | Svg | 29,535 | 19 | 15 | 19 |
@@ -43,45 +43,26 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `4.11.1` (2026-08-27)
-- **Last commit**: 2026-12-06
+- **Last commit**: 2026-12-09
 
 ## Popularity
 
-- **Stars**: 2,449 · **Forks**: 366 · **Open issues**: 3,455 · **Contributors**: 128
+- **Stars**: 2,451 · **Forks**: 366 · **Open issues**: 3,457 · **Contributors**: 128
 
 ## Totals (cumulative)
 
-- **Releases**: 18 · **Merged PRs**: 1259 · **Open PRs**: 39 · **Closed issues**: 2877 · **Open issues**: 578 · **Commits**: 10269
+- **Releases**: 18 · **Merged PRs**: 1261 · **Open PRs**: 39 · **Closed issues**: 2878 · **Open issues**: 579 · **Commits**: 10274
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 0 | 14 | 15 | 0 | 0 | 43 |
-| last60d | 2026-10-10 | 0 | 39 | 16 | 0 | 1 | 122 |
-| 90d | 2026-09-10 | 0 | 50 | 17 | 0 | 2 | 172 |
-| last180d | 2026-06-12 | 2 | 76 | 19 | 4 | 3 | 287 |
-| 360d | 2025-12-14 | 2 | 127 | 23 | 8 | 5 | 505 |
-| last720d | 2024-12-19 | 6 | 217 | 26 | 21 | 10 | 822 |
-
-## Distribution status
-
-Reported by **237** distros on [repology.org](https://repology.org/project/scons). **44** are ✅ on the latest upstream release, **132** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `4.10.1` | ⚠️ outdated |
-| Debian 14 | `4.10.1` | ⚠️ outdated |
-| Debian 13 | `4.8.1` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `4.8.1` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `4.5.2` | ⚠️ outdated |
-| Arch | `4.11.1` | ✅ latest |
-| Homebrew | `4.11.1` | ✅ latest |
-| Fedora rawhide | `4.11.1` | ✅ latest |
-| Nix unstable | `4.10.1` | ⚠️ outdated |
-| Void | `4.11.1` | ✅ latest |
-| Alpine edge | `4.10.1` | ⚠️ outdated |
-| openSUSE Tumbleweed | `4.11.1` | ✅ latest |
+| 30d | 2026-11-10 | 0 | 14 | 15 | 1 | 1 | 48 |
+| last60d | 2026-10-11 | 0 | 41 | 16 | 1 | 2 | 127 |
+| 90d | 2026-09-11 | 0 | 52 | 17 | 1 | 3 | 177 |
+| last180d | 2026-06-13 | 2 | 78 | 19 | 5 | 4 | 292 |
+| 360d | 2025-12-15 | 2 | 129 | 23 | 9 | 6 | 510 |
+| last720d | 2024-12-20 | 6 | 219 | 26 | 22 | 11 | 827 |
 
 ## Improve this data
 
@@ -92,4 +73,4 @@ Install metadata for scons lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261209.yml` · 2026-12-09T12:54:42Z._
+_Snapshot: `data/card/261210.yml` · 2026-12-10T17:00:20Z._
