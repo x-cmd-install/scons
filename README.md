@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 0 | 15 | 16 | 1 | 1 | 50 |
-| last60d | 2026-10-12 | 0 | 40 | 17 | 1 | 2 | 129 |
-| 90d | 2026-09-12 | 0 | 53 | 18 | 1 | 3 | 179 |
-| last180d | 2026-06-14 | 2 | 79 | 20 | 5 | 4 | 294 |
-| 360d | 2025-12-16 | 2 | 130 | 24 | 9 | 6 | 512 |
-| last720d | 2024-12-21 | 6 | 220 | 27 | 22 | 11 | 829 |
+| 30d | 2026-11-12 | 0 | 15 | 15 | 1 | 1 | 50 |
+| last60d | 2026-10-13 | 0 | 38 | 17 | 1 | 2 | 129 |
+| 90d | 2026-09-13 | 0 | 53 | 18 | 1 | 3 | 179 |
+| last180d | 2026-06-15 | 2 | 79 | 20 | 5 | 4 | 294 |
+| 360d | 2025-12-17 | 2 | 130 | 24 | 9 | 6 | 512 |
+| last720d | 2024-12-22 | 6 | 219 | 27 | 22 | 11 | 829 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for scons lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T15:45:24Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T16:30:28Z._
