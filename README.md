@@ -14,15 +14,15 @@ x install scons
 
 ## Code insight
 
-Total: **320,418** lines of code across **2428** files in the top 5 languages.
+Total: **320,480** lines of code across **2428** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 165,063 | 51,154 | 38,247 | 1784 |
+| Python | 165,115 | 51,147 | 38,253 | 1784 |
 | Xml | 78,918 | 5,031 | 8,021 | 544 |
 | XSL | 37,221 | 2,050 | 4,906 | 58 |
 | Svg | 29,535 | 19 | 15 | 19 |
-| ReStructuredText | 3,534 | 0 | 1,186 | 23 |
+| ReStructuredText | 3,544 | 0 | 1,190 | 23 |
 
 ## OpenSSF Scorecard
 
@@ -43,7 +43,7 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `4.11.1` (2026-08-27)
-- **Last commit**: 2026-12-20
+- **Last commit**: 2026-12-21
 
 ## Popularity
 
@@ -51,18 +51,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 18 · **Merged PRs**: 1265 · **Open PRs**: 40 · **Closed issues**: 2880 · **Open issues**: 577 · **Commits**: 10283
+- **Releases**: 18 · **Merged PRs**: 1266 · **Open PRs**: 39 · **Closed issues**: 2881 · **Open issues**: 576 · **Commits**: 10287
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 0 | 14 | 9 | 1 | 1 | 29 |
-| last60d | 2026-10-21 | 0 | 27 | 17 | 1 | 1 | 71 |
-| 90d | 2026-09-21 | 0 | 54 | 17 | 1 | 3 | 176 |
-| last180d | 2026-06-23 | 2 | 82 | 20 | 5 | 4 | 278 |
-| 360d | 2025-12-25 | 2 | 129 | 24 | 9 | 6 | 488 |
-| last720d | 2024-12-30 | 6 | 222 | 27 | 22 | 11 | 828 |
+| 30d | 2026-11-21 | 0 | 14 | 8 | 1 | 1 | 35 |
+| last60d | 2026-10-22 | 0 | 27 | 16 | 1 | 1 | 77 |
+| 90d | 2026-09-22 | 0 | 55 | 16 | 1 | 3 | 182 |
+| last180d | 2026-06-24 | 2 | 83 | 19 | 5 | 4 | 284 |
+| 360d | 2025-12-26 | 2 | 129 | 23 | 9 | 6 | 494 |
+| last720d | 2024-12-31 | 6 | 223 | 26 | 22 | 11 | 831 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for scons lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T05:52:24Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T06:19:20Z._
