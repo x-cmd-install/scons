@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 2,455 · **Forks**: 375 · **Open issues**: 3,458 · **Contributors**: 130
+- **Stars**: 2,455 · **Forks**: 376 · **Open issues**: 3,458 · **Contributors**: 130
 
 ## Totals (cumulative)
 
-- **Releases**: 18 · **Merged PRs**: 1276 · **Open PRs**: 43 · **Closed issues**: 2893 · **Open issues**: 565 · **Commits**: 10321
+- **Releases**: 18 · **Merged PRs**: 1276 · **Open PRs**: 44 · **Closed issues**: 2893 · **Open issues**: 565 · **Commits**: 10321
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 0 | 19 | 11 | 2 | 1 | 66 |
-| last60d | 2026-11-02 | 0 | 33 | 21 | 2 | 1 | 109 |
-| 90d | 2026-10-03 | 0 | 58 | 21 | 2 | 2 | 213 |
-| last180d | 2026-07-05 | 2 | 90 | 24 | 5 | 3 | 321 |
-| 360d | 2026-01-06 | 2 | 133 | 28 | 10 | 5 | 513 |
-| last720d | 2025-01-11 | 6 | 232 | 31 | 23 | 11 | 865 |
+| 30d | 2026-12-03 | 0 | 17 | 12 | 2 | 1 | 66 |
+| last60d | 2026-11-03 | 0 | 33 | 22 | 2 | 1 | 109 |
+| 90d | 2026-10-04 | 0 | 58 | 22 | 2 | 2 | 213 |
+| last180d | 2026-07-06 | 2 | 89 | 25 | 5 | 3 | 321 |
+| 360d | 2026-01-07 | 2 | 133 | 29 | 10 | 5 | 513 |
+| last720d | 2025-01-12 | 6 | 232 | 32 | 23 | 11 | 865 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for scons lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T07:40:45Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T07:04:33Z._
