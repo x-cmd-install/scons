@@ -7,7 +7,7 @@ about:
   latestVersion: "4.11.1"
   latestRelease: "4.11.1"
   latestPrerelease: "3.0.5a2"
-  collectedAt: 2027-01-01T07:40:14Z
+  collectedAt: 2027-01-02T07:04:03Z
 timeline:
   created: 2017-09-24
   lastCommit: 2026-12-30
@@ -17,10 +17,10 @@ timeline:
 popularity:
   star: 2455
   watcher: 54
-  fork: 375
+  fork: 376
   release: 18
   contributor: 130
-  pullRequest: 1466
+  pullRequest: 1467
   issue: 3458
 language:
   Python: 8656751
@@ -46,63 +46,63 @@ language:
 totalBytes: 9841489
 recent:
   last30d:
-    since: 2026-12-02
+    since: 2026-12-03
     release: 0
-    mergedPR: 19
-    openPR: 11
+    mergedPR: 17
+    openPR: 12
     closedIssue: 2
     openIssue: 1
     commit: 66
   last60d:
-    since: 2026-11-02
+    since: 2026-11-03
     release: 0
     mergedPR: 33
-    openPR: 21
+    openPR: 22
     closedIssue: 2
     openIssue: 1
     commit: 109
   last90d:
-    since: 2026-10-03
+    since: 2026-10-04
     release: 0
     mergedPR: 58
-    openPR: 21
+    openPR: 22
     closedIssue: 2
     openIssue: 2
     commit: 213
   last180d:
-    since: 2026-07-05
+    since: 2026-07-06
     release: 2
-    mergedPR: 90
-    openPR: 24
+    mergedPR: 89
+    openPR: 25
     closedIssue: 5
     openIssue: 3
     commit: 321
   last360d:
-    since: 2026-01-06
+    since: 2026-01-07
     release: 2
     mergedPR: 133
-    openPR: 28
+    openPR: 29
     closedIssue: 10
     openIssue: 5
     commit: 513
   last720d:
-    since: 2025-01-11
+    since: 2025-01-12
     release: 6
     mergedPR: 232
-    openPR: 31
+    openPR: 32
     closedIssue: 23
     openIssue: 11
     commit: 865
 total:
   release: 18
   mergedPR: 1276
-  openPR: 43
+  openPR: 44
   closedIssue: 2893
   openIssue: 565
   commit: 10321
 ---
 path: /home/runner/.x-repo/github.com/SCons/scons
-collectedAt: 2027-01-01T07:40:23Z
+collectedAt: 2027-01-02T07:04:12Z
 loc:
   Python:
     code: 165503
